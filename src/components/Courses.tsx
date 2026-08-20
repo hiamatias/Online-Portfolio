@@ -6,7 +6,7 @@ export default function Courses({ language }: CoursesProps) {
   const content = translations[language].courses;
 
   return (
-    <div className="h-full w-full p-10">
+    <div className="h-full w-full p-5 sm:p-6 lg:p-10">
 
       {/* TITLE */}
       <div className="flex items-center gap-5">

@@ -5,9 +5,9 @@ export const background = `
 `
 
 export const mainDiv = `
-    relative
-    min-h-screen
-    overflow-hidden
+  relative
+  min-h-screen
+  overflow-x-hidden
 `
 
 export const mainDivGradient = `

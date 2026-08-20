@@ -9,7 +9,7 @@ export default function Contact({language, }: ContactProps) {
   const content = translations[language].contact;
 
   return (
-    <div className="flex h-full min-h-0 w-full flex-col p-10">
+    <div className="flex h-auto min-h-0 w-full flex-col p-5 sm:p-6 lg:h-full lg:p-10">
 
       {/* Title */}
         <div className={divTitle}>
@@ -35,7 +35,7 @@ export default function Contact({language, }: ContactProps) {
         </div>
 
         {/* CONTACT GRID */}
-        <div className="mt-10 grid w-full gap-4 md:grid-cols-2">
+        <div className="mt-8 grid w-full gap-4 xl:grid-cols-2">
 
           {/* EMAIL */}
           <a href={`mailto:${content.email.value}`}

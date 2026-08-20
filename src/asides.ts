@@ -1,11 +1,13 @@
 export const firstAside = `
-  absolute
-  left-0
-    top-[45px]
-    z-10
-    flex
-    w-[400px]
-    flex-col
-    items-center
-    text-center
+  relative
+  z-10
+
+  flex
+  w-full
+  min-w-0
+  flex-col
+  items-center
+  text-center
+
+  lg:w-[320px]
 `

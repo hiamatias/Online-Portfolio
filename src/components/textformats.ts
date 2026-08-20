@@ -45,11 +45,12 @@ export const projectGrid = `
     border
     border-white/10
     bg-white/5
-    p-6
+    p-5
     transition
     hover:border-blue-300/20
     hover:bg-white/[0.07]
-    md:grid-cols-[1fr_260px]
+    xl:grid-cols-[minmax(0,1fr)_220px]
+    2xl:grid-cols-[minmax(0,1fr)_260px]
     `
 
 export const projectImage = `
@@ -216,25 +217,27 @@ export const contactDetail = `
     group-hover:text-blue-200
     `
 
-export const contactDownloadCV = `mt-8
-     flex
-    h-[50px]
-    w-[220px]
-    -translate-y-[12px]
-    items-center
-    justify-center
-    gap-2
-    justify-self-center
-    rounded-2xl
-    border
-    border-blue-300/20
-    bg-blue-300/10
-    px-6
-    py-4
-    text-xs
-    text-white/70
-    transition
-    hover:border-blue-300/40
-    hover:bg-blue-300/15
-    hover:text-blue-200
-    `
+export const contactDownloadCV = `
+  mt-2
+  flex
+  h-[50px]
+  w-full
+  max-w-[220px]
+  items-center
+  justify-center
+  justify-self-center
+  gap-2
+  rounded-2xl
+  border
+  border-blue-300/20
+  bg-blue-300/10
+  px-6
+  py-4
+  text-xs
+  text-white/70
+  transition
+  hover:border-blue-300/40
+  hover:bg-blue-300/15
+  hover:text-blue-200
+  xl:-translate-y-[6px]
+`

@@ -1,24 +1,30 @@
 export const authorDiv = `
     flex
-    left-[35px]
-    top-[45px]
-    z-20
-    flex
-    w-[320px]
+    w-full
+    max-w-[320px]
     items-center
-    gap-5
+    justify-center
+    gap-4
+
+    lg:justify-start
+    lg:gap-5
     `
 
 export const authorDivImage = `
     relative
-    h-[95px]
-    w-[95px]
+
+    h-[80px]
+    w-[80px]
+
     shrink-0
     overflow-hidden
     rounded-full
     border
     border-white/20
     bg-white/5
+
+    sm:h-[95px]
+    sm:w-[95px]
     `
 
 export const authorDivText = `
@@ -55,19 +61,31 @@ export const languagesDivDropdown = `
     `
 
 export const projectshowDiv = `
-    flex
-    h-full
-    min-h-0
-    w-full
-    flex-col
-    p-10
-    `
+  flex
+  h-auto
+  min-h-0
+  w-full
+  flex-col
+
+  p-5
+
+  sm:p-6
+
+  lg:h-full
+  lg:p-10
+`
 
 export const projectDivScroll = `
-    project-scrollbar
-    mt-8
-    min-h-0
-    flex-1
-    overflow-y-auto
-    pr-3
-    `
+  project-scrollbar
+
+  mt-6
+  min-h-0
+  flex-1
+
+  overflow-visible
+  pr-0
+
+  lg:mt-8
+  lg:overflow-y-auto
+  lg:pr-3
+`

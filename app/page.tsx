@@ -41,68 +41,92 @@ export default function Home() {
 
         <div className={mainContainer}>
 
-      {/* First Section */}
-      <section className={firstSection}>
+        <section className={firstSection}>
 
         {/* Outer Container */}
         <div className={outerContainer}>
 
+          {/* SIDEBAR */}
           <aside className={firstAside}>
 
+            {/* AUTHOR */}
             <div className={authorDiv}>
+
               {/* Foto */}
-              <div className={authorDivImage}> <Image {...authorImage} /> </div>
+              <div className={authorDivImage}>
+                <Image {...authorImage} />
+              </div>
 
               {/* Texto */}
               <div className={authorDivText}>
-                <div className= {authorDivText2}> <span className={authorSpan}>Tiago Matias</span></div>
-                <div className= {authorDivText2}> <span className={authorSpan}>Software Engineer</span></div>
+
+                <div className={authorDivText2}>
+                  <span className={authorSpan}>
+                    Tiago Matias
+                  </span>
+                </div>
+
+                <div className={authorDivText2}>
+                  <span className={authorSpan}>
+                    Software Engineer
+                  </span>
+                </div>
+
               </div>
             </div>
 
+
+            {/* NAVIGATION */}
             <nav className={menuNav}>
               {tabs.map((tab) => {
                 const isActive = activeTab === tab;
 
                 return (
-                  <button key={tab} type="button" onClick={() => setActiveTab(tab)} className={buttonNav(isActive)}>{content.tabs[tab]}
+                  <button
+                    key={tab}
+                    type="button"
+                    onClick={() => setActiveTab(tab)}
+                    className={buttonNav(isActive)}
+                  >
+                    {content.tabs[tab]}
                   </button>
                 );
               })}
             </nav>
+
           </aside>
+
+
+          {/* INNER CONTAINER */}
+          <div className={innerContainer}>
+
+            {activeTab === "about" && (
+              <AboutMe language={language} />
+            )}
+
+            {activeTab === "courses" && (
+              <Courses language={language} />
+            )}
+
+            {activeTab === "projects" && (
+              <Projects language={language} />
+            )}
+
+            {activeTab === "experience" && (
+              <Experience language={language} />
+            )}
+
+            {activeTab === "skills" && (
+              <Skills language={language} />
+            )}
+
+            {activeTab === "contact" && (
+              <Contact language={language} />
+            )}
+
+          </div>
+
         </div>
-
-        {/* Inner Container */}
-        <div className={innerContainer}>
-
-        {activeTab === "about" && (
-          <AboutMe language={language} />
-        )}
-
-        {activeTab === "courses" && (
-          <Courses language={language} />
-        )}
-
-         {activeTab === "projects" && (
-          <Projects language={language} />
-        )}
-
-         {activeTab === "experience" && (
-          <Experience language={language} />
-        )}
-
-        {activeTab === "skills" && (
-          <Skills language={language} />
-        )}
-
-        {activeTab === "contact" && (
-          <Contact language={language} />
-        )}
-
-        </div>
-  
-
       </section></div></div>
     </main>
   );

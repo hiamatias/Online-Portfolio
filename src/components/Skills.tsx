@@ -16,14 +16,7 @@ export default function Skills({
   const content = translations[language].skills;
 
   return (
-    <div className="
-        flex
-        h-full
-        min-h-0
-        w-full
-        flex-col
-        p-10
-      "
+    <div className="flex h-auto min-h-0 w-full flex-col p-5 sm:p-6 lg:h-full lg:p-10"
     >
       {/* TITLE */}
       <div className={divTitle}>
@@ -33,7 +26,7 @@ export default function Skills({
 
       {/* CONTENT */}
       <div className={projectDivScroll}>
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid gap-5 xl:grid-cols-2">
 
           {/* PROGRAMMING */}
           <SkillBlock number="01" title={content.programming.title} skills={content.programming.items}/>

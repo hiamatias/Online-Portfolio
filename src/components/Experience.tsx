@@ -10,7 +10,7 @@ export default function Experience({language,}: ExperienceProps) {
   const content = translations[language].experience;
 
   return (
-    <div className="flex h-full min-h-0 w-full flex-col p-10">
+    <div className="flex h-auto min-h-0 w-full flex-col p-5 sm:p-6 lg:h-full lg:p-10">
       {/* TITLE - FIXED */}
       <div className={divTitle}> 
       <h2 className={title}>{content.title}</h2>

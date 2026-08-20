@@ -46,3 +46,11 @@ body {
 .project-scrollbar::-webkit-scrollbar-thumb:hover {
   background: rgba(147, 197, 253, 0.5);
 }
+
+.tab-scrollbar {
+  scrollbar-width: none;
+}
+
+.tab-scrollbar::-webkit-scrollbar {
+  display: none;
+}

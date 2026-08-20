@@ -40,7 +40,7 @@ export default function LanguageSelector({language, onLanguageChange,}: Language
 };
 
   return (
-    <div className="fixed right-[30px] top-[30px] z-50">
+    <div className="fixed right-3 top-3 z-50 md:right-[30px] md:top-[30px]">
       {/* Main Button */}
       <button type="button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} className={buttonLanguage}
       >

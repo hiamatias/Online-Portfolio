@@ -7,7 +7,7 @@ export default function AboutMe({ language }: AboutMeProps) {
   const content = translations[language].about;
 
   return (
-    <div className="h-full w-full p-10">
+    <div className="h-full w-full p-5 sm:p-6 lg:p-10">
 
       {/* Title */}
       <div className={divTitle}>
