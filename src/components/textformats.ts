@@ -159,3 +159,82 @@ export const skillbox = `
     hover:bg-blue-300/10
     hover:text-blue-200
     `
+export const contactStatus = `
+    inline-flex 
+    items-center 
+    gap-2 
+    rounded-full 
+    border 
+    border-blue-200/10 
+    bg-blue-300/5 
+    px-4 
+    py-2
+    `
+export const contactLine = `
+    text-[10px] 
+    font-medium 
+    uppercase 
+    tracking-[0.25em] 
+    text-blue-100/70
+    `
+export const contactHeading = `
+    text-3xl 
+    font-semibold 
+    tracking-tight 
+    text-white
+    `
+export const contactDescription = `
+    mx-auto 
+    mt-4 
+    max-w-2xl 
+    leading-7 
+    text-white/55
+    `
+export const contactBox = `
+    group
+    rounded-2xl
+    border
+    border-white/10
+    bg-white/5
+    p-4
+    transition
+    duration-200
+    hover:border-blue-300/25
+    hover:bg-white/[0.07]
+    `
+export const contactPlatform = `
+    text-xs 
+    font-semibold 
+    uppercase 
+    tracking-[0.2em] 
+    text-blue-200/60
+    `
+export const contactDetail = `
+    truncate 
+    text-white/70 
+    transition 
+    group-hover:text-blue-200
+    `
+
+export const contactDownloadCV = `mt-8
+     flex
+    h-[50px]
+    w-[220px]
+    -translate-y-[12px]
+    items-center
+    justify-center
+    gap-2
+    justify-self-center
+    rounded-2xl
+    border
+    border-blue-300/20
+    bg-blue-300/10
+    px-6
+    py-4
+    text-xs
+    text-white/70
+    transition
+    hover:border-blue-300/40
+    hover:bg-blue-300/15
+    hover:text-blue-200
+    `

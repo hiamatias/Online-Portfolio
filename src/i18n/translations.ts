@@ -243,6 +243,12 @@ export const translations = {
         url: "https://github.com/hiamatias",
       },
 
+      instagram: {
+        label: "Instagram",
+        value: "@tiagomattias",
+        url: "https://www.instagram.com/tiagomattias/",
+      },
+
       location: {
         label: "Location",
         value: "Vienna, Austria",
@@ -488,8 +494,14 @@ export const translations = {
 
       github: {
         label: "GitHub",
-        value: "@hiamatias",
+        value: "hiamatias",
         url: "https://github.com/hiamatias",
+      },
+
+      instagram: {
+        label: "Instagram",
+        value: "@tiagomattias",
+        url: "https://www.instagram.com/tiagomattias/",
       },
 
       location: {
