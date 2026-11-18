@@ -57,30 +57,38 @@ export const translations = {
       `
       },
 
-    certificationsTitle: "Certifications",
-      certifications:
-      "Add your professional certifications here.",
+      certificationsTitle: "Certifications",
+        certifications: "Bachelor's Degree in Software Engineering",
+        downloadCertificate: "Download certificate",
 
     learningTitle: "Currently Learning",
     learning:
       "Technologies, frameworks or subjects that I am currently studying.",
       },
 
-    projects: {
-      title: "Projects",
+      projects: {
+  title: "Projects",
 
       items: [
         {
           title: "Multi-Agent Path Finding",
-          description:`
+          description: `
             Multi-agent navigation simulator for logistics environments, developed to study the **Multi-Agent Path Finding (MAPF)** 
             problem on a 2D grid with multiple robots, static obstacles, temporary dynamic obstacles, conflict resolution, 
             and experimental evaluation.
-            `
+          `
+        },
+        {
+          title: "Company Website",
+          description: `
+            A website I designed and developed for my father's home renovation business. 
+            With over 30 years of experience in residential remodeling, the goal was to create an online presence that showcases his services, 
+            highlights his experience, and helps potential customers discover the business and get in touch.
+          `
         },
       ],
-      },
-
+    },
+      
     experience: {
       title: "Experience",
 
@@ -310,9 +318,9 @@ export const translations = {
           Entwarf und entwickelte verschiedene Projekte mit SQL, Docker, Webtechnologien und weiteren Programmiersprachen.",`
       },
 
-      certificationsTitle: "Zertifizierungen",
-      certifications:
-        "Hier können meine beruflichen Zertifizierungen aufgeführt werden.",
+      certificationsTitle: "Zertifikate",
+        certifications: "Bachelorabschluss in Software Engineering",
+        downloadCertificate: "Zertifikat herunterladen",
 
       learningTitle: "Aktuell lerne ich",
       learning:
@@ -329,6 +337,15 @@ export const translations = {
             (MAPF)** auf einem 2D-Raster mit mehreren Robotern, statischen Hindernissen, temporären dynamischen Hindernissen, 
             Konfliktlösung und experimenteller Auswertung.
             `,
+        },
+        {
+          title: "Firmenwebsite",
+          description: `
+            Eine Website, die ich für das Renovierungsunternehmen meines Vaters entworfen und entwickelt habe. 
+            Mit über 30 Jahren Erfahrung in der Renovierung von Häusern und Wohnungen war das Ziel, 
+            eine Online-Präsenz zu schaffen, die seine Dienstleistungen und Erfahrung präsentiert und es potenziellen Kunden erleichtert, 
+            das Unternehmen zu finden und Kontakt aufzunehmen.
+          `
         },
       ],
       },

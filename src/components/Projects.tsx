@@ -1,6 +1,7 @@
 import Image from "next/image";
 import {Language, translations,} from "@/src/i18n/translations";
 import project1Image from "@/src/img/projects/project1.png";
+import project2Image from "@/src/img/projects/project2.png";
 import { projectDivScroll, projectshowDiv } from "../divs";
 import { divTitle, divContent, title, paragraphs, highlights, projectGrid, projectImage, githublink } from "./textformats";
 
@@ -9,7 +10,11 @@ type ProjectsProps = {language: Language;};
 const projectData = [
   {
     image: project1Image,
-    github: "https://github.com/hiamatias/MAPF-Warehouse-Simulator.git",
+    github: "https://github.com/hiamatias/MAPF-Warehouse-Simulator",
+  },
+  {
+    image: project2Image,
+    github: "https://github.com/hiamatias/toymatiaswebsite.git",
   },
 ];
 

@@ -27,6 +27,7 @@ export default function Courses({ language }: CoursesProps) {
             {content.completedTitle}
           </h3>
 
+
           <div className="mt-5 flex flex-col gap-4">
 
             <div className="rounded-xl border border-white/10 bg-white/5 p-5">
@@ -55,9 +56,24 @@ export default function Courses({ language }: CoursesProps) {
             {content.certificationsTitle}
           </h3>
 
-          <p className="mt-3 leading-6 text-white/60">
-            {content.certifications}
-          </p>
+          <div className="mt-4 flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/5 p-5 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <h4 className="text-sm font-semibold text-white">
+                {content.certifications}
+              </h4>
+              <p className="mt-1 text-xs text-white/40">
+                Software Engineering
+              </p>
+            </div>
+
+            <a
+              href="/certificates/bachelors-degree-software-engineering.pdf"
+              download="Tiago-Matias-Bachelors-Degree-in-Software-Engineering.pdf"
+              className="flex shrink-0 items-center justify-center gap-2 rounded-xl border border-blue-300/20 bg-blue-300/10 px-5 py-3 text-xs text-blue-200 transition hover:border-blue-300/40 hover:bg-blue-300/20"
+            >
+              <span>{content.downloadCertificate}</span>
+            </a>
+          </div>
         </section>
 
 
